@@ -1,0 +1,41 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+     <meta charset="UTF-8">
+     <meta http-equiv="X-UA-Compatible" content="IE=edge">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Drapeau France</title>
+     <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+     <section>
+         <p>FRANCE</p>
+         <div class="container"></div>
+     </section>
+     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.7.1/gsap.min.js"></script>
+     <script>
+         for (var a =1 ; a<=200 ;a++) {
+             var container = document.querySelector('.container');
+             container.innerHTML+="<span></span>"
+         }
+         //Coloration bleu
+         for (var i=1; i<=66 ;i++){
+             var barre_bleu =document.querySelector("span:nth-child("+ i +")")
+             barre_bleu.style.background ="blue"
+         }
+         //Coloration rouge
+         for (var i=134; i<=200 ;i++){
+             var barre_bleu =document.querySelector("span:nth-child("+ i +")")
+             barre_bleu.style.background ="red"
+         }
+
+         TweenMax.from(".container span",{
+             Transform:"translateZ(1000px)",
+             stagger:{
+                 from:"center",
+                 amount:5,
+             }
+         })
+     </script>
+ </body>
+ </html>
